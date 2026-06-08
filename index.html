@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lucky Wheel</title>
+</head>
+<body>
+    <h1>Welcome to My Lucky Wheel</h1>
+
+    <button onclick="spinWheel()">Spin</button>
+
+    <p id="result"></p>
+
+    <script>
+        function spinWheel() {
+            let prizes = [
+              "$70"
+              "$150"
+              "$Try Again"
+              "₦100",
+                "₦500",
+                "₦1000",
+                "Try Again"
+            ];
+
+            let result =
+                prizes[Math.floor(Math.random() * prizes.length)];
+
+            document.getElementById("result").innerHTML =
+             "You loss:   "You won: " + result;
+        }
+    </script>
+</body>
+</html>
